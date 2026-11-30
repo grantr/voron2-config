@@ -241,8 +241,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"SpoolmanScale/spoolmanscale-3-orca_ABS_40m27s.gcode\",\"job_id\":\"0000A4\",\"object_height\":41.8,\"start_time\":1796015042.929989}",
-        "outlines": "{\"filename\":\"SpoolmanScale/spoolmanscale-2-orca_ABS_8h8m.gcode\",\"objects\":[[[82.0,126.9],[82.8,126.1],[93.2,126.1],[94.0,126.9],[94.0,173.1],[93.2,173.9],[82.8,173.9],[82.0,173.1],[82.0,126.9]],[[118.0,51.0],[118.1,49.6],[118.4,48.6],[118.9,47.6],[119.7,46.5],[120.8,45.6],[122.0,44.9],[123.3,44.5],[124.4,44.3],[211.5,44.3],[213.4,44.7],[214.9,45.4],[216.2,46.5],[217.3,48.1],[217.8,49.4],[218.0,51.0],[218.0,249.6],[217.8,251.1],[217.0,252.7],[216.0,253.9],[214.5,255.0],[212.9,255.5],[211.3,255.7],[124.4,255.7],[122.5,255.4],[120.8,254.6],[119.4,253.3],[118.5,252.1],[118.1,250.9],[118.0,249.6],[118.0,51.0]]]}"
+        "last_occupied": "{\"filename\":\"SpoolmanScale/spoolmanscale-3-orca_ABS_40m27s.gcode\",\"job_id\":\"0000A5\",\"object_height\":41.8,\"start_time\":1796015083.0306287}",
+        "outlines": "{\"filename\":\"SpoolmanScale/spoolmanscale-3-orca_ABS_40m27s.gcode\",\"objects\":[[[145.1,125.4],[149.5,125.4],[154.9,127.0],[154.9,173.0],[149.5,174.6],[145.1,174.6],[145.1,125.4]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
