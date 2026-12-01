@@ -22,10 +22,10 @@
     },
     "gcode_render_mode": 0,
     "glass_probe": {
-      "board": "drm/4c/100bm/800x480/32bpp",
-      "frame_ms": 7.317389,
+      "board": "egl/4c/100bm/800x480/32bpp",
+      "frame_ms": 7.227703,
       "passed": false,
-      "version": "1.1.0 (e82a1bb)"
+      "version": "1.1.1 (334379d)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
