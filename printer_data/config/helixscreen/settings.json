@@ -241,8 +241,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"SpoolmanScale/spoolmanscale-3-orca_ABS_40m27s.gcode\",\"job_id\":\"0000A6\",\"object_height\":41.8,\"start_time\":1796015250.9698539}",
-        "outlines": "{\"filename\":\"SpoolmanScale/spoolmanscale-3-orca_ABS_40m27s.gcode\",\"objects\":[[[145.1,125.4],[149.5,125.4],[154.9,127.0],[154.9,173.0],[149.5,174.6],[145.1,174.6],[145.1,125.4]]]}"
+        "last_occupied": "{\"filename\":\"Voron2/GooseBeltPurger/mmu-completion-orca_ABS_1h45m.gcode\",\"job_id\":\"0000A7\",\"object_height\":28.6,\"start_time\":1796175086.2695134}",
+        "outlines": "{\"filename\":\"Voron2/GooseBeltPurger/mmu-completion-orca_ABS_1h45m.gcode\",\"objects\":[[[125.8,109.1],[126.0,108.8],[126.2,108.6],[134.8,106.6],[174.1,106.6],[174.1,146.6],[134.8,146.6],[126.0,144.5],[125.8,144.1],[125.8,109.1]],[[81.3,155.0],[116.3,148.9],[118.7,148.6],[215.4,148.6],[217.7,150.3],[218.7,157.8],[218.4,158.3],[178.5,186.3],[138.1,193.4],[82.4,159.2],[82.0,158.6],[81.3,155.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -404,20 +404,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 14.324999999981921
+            "used_h": 15.428611111089676
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 14.324999999981921
+            "used_h": 15.428611111089676
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 14.324999999981921
+            "used_h": 15.428611111089676
           }
         },
-        "total_h": 14.324999999981921
+        "total_h": 15.428611111089676
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
