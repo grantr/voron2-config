@@ -98,19 +98,6 @@
         "total": 554
       },
       {
-        "heating": 227,
-        "phases": {
-          "BED_MESH": 21,
-          "HOMING": 18,
-          "PURGING": 228,
-          "QGL": 38
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795579791,
-        "total": 446,
-        "window": 1
-      },
-      {
         "heating": 223,
         "phases": {
           "BED_MESH": 11,
@@ -238,6 +225,19 @@
         "timestamp": 1796357789,
         "total": 275,
         "window": 1
+      },
+      {
+        "heating": 158,
+        "phases": {
+          "BED_MESH": 7,
+          "HOMING": 18,
+          "PURGING": 21,
+          "QGL": 31
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796359354,
+        "total": 217,
+        "window": 1
       }
     ]
   },
@@ -247,7 +247,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"SpoolmanScale/spoolmanscale-adapter-orca_ABS_40m27s.gcode\",\"job_id\":\"0000AE\",\"object_height\":41.8,\"start_time\":1796358795.2289536}",
+        "last_occupied": "{\"filename\":\"SpoolmanScale/spoolmanscale-adapter-orca_ABS_40m27s.gcode\",\"job_id\":\"0000AF\",\"object_height\":41.8,\"start_time\":1796359137.5138597}",
         "outlines": "{\"filename\":\"SpoolmanScale/spoolmanscale-adapter-orca_ABS_40m27s.gcode\",\"objects\":[[[145.1,125.4],[149.5,125.4],[154.9,127.0],[154.9,173.0],[149.5,174.6],[145.1,174.6],[145.1,125.4]]]}"
       },
       "default_macros": {
@@ -410,20 +410,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 17.03249999998029
+            "used_h": 17.495833333315176
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 17.03249999998029
+            "used_h": 17.495833333315176
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 17.03249999998029
+            "used_h": 17.495833333315176
           }
         },
-        "total_h": 17.03249999998029
+        "total_h": 17.495833333315176
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -576,10 +576,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.6572005152702332
+        "heat_rate": 0.6755247116088867
       },
       "heater_bed": {
-        "heat_rate": 7.026830673217773
+        "heat_rate": 5.1923041343688965
       }
     }
   },
