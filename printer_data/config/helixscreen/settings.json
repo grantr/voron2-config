@@ -245,8 +245,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Voron2/GooseBeltPurger/mmu-completion-orca_ABS_1h44m.gcode\",\"job_id\":\"0000A9\",\"object_height\":28.6,\"start_time\":1796189933.7637858}",
-        "outlines": "{\"filename\":\"Voron2/GooseBeltPurger/mmu-completion-orca_ABS_1h44m.gcode\",\"objects\":[[[81.3,155.3],[116.3,149.2],[118.7,148.9],[215.4,148.9],[217.7,150.6],[218.7,158.1],[218.4,158.6],[177.7,186.5],[139.8,193.1],[82.4,159.5],[82.0,158.8],[81.3,155.3]],[[125.4,109.4],[125.5,109.1],[125.7,108.9],[134.3,106.9],[174.6,106.9],[174.6,146.9],[134.3,146.9],[125.6,144.8],[125.4,144.4],[125.4,109.4]]]}"
+        "last_occupied": "{\"filename\":\"SpoolmanScale/spoolmanscale-adapter-orca_ABS_40m27s.gcode\",\"job_id\":\"0000AA\",\"object_height\":41.8,\"start_time\":1796353106.1791642}",
+        "outlines": "{\"filename\":\"SpoolmanScale/spoolmanscale-adapter-orca_ABS_40m27s.gcode\",\"objects\":[[[145.1,125.4],[149.5,125.4],[154.9,127.0],[154.9,173.0],[149.5,174.6],[145.1,174.6],[145.1,125.4]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
