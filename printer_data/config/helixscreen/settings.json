@@ -247,7 +247,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"SpoolmanScale/spoolmanscale-adapter-orca_ABS_40m27s.gcode\",\"job_id\":\"0000AD\",\"object_height\":41.8,\"start_time\":1796357513.8410633}",
+        "last_occupied": "{\"filename\":\"SpoolmanScale/spoolmanscale-adapter-orca_ABS_40m27s.gcode\",\"job_id\":\"0000AE\",\"object_height\":41.8,\"start_time\":1796358795.2289536}",
         "outlines": "{\"filename\":\"SpoolmanScale/spoolmanscale-adapter-orca_ABS_40m27s.gcode\",\"objects\":[[[145.1,125.4],[149.5,125.4],[154.9,127.0],[154.9,173.0],[149.5,174.6],[145.1,174.6],[145.1,125.4]]]}"
       },
       "default_macros": {
