@@ -66,14 +66,6 @@
     "entries": [
       {
         "phases": {
-          "BED_MESH": 207
-        },
-        "temp_bucket": 2,
-        "timestamp": 1778805496,
-        "total": 265
-      },
-      {
-        "phases": {
           "BED_MESH": 76,
           "HOMING": 155
         },
@@ -238,6 +230,19 @@
         "timestamp": 1796362256,
         "total": 397,
         "window": 1
+      },
+      {
+        "heating": 404,
+        "phases": {
+          "BED_MESH": 13,
+          "HOMING": 18,
+          "PURGING": 1,
+          "QGL": 89
+        },
+        "temp_bucket": 1,
+        "timestamp": 1796536026,
+        "total": 619,
+        "window": 1
       }
     ]
   },
@@ -247,7 +252,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Voron2/Emu/mmu-completion-2-orca_ABS_1h21m.gcode\",\"job_id\":\"0000B1\",\"object_height\":78.0,\"start_time\":1796534646.3296578}",
+        "last_occupied": "{\"filename\":\"Voron2/Emu/mmu-completion-2-orca_ABS_1h21m.gcode\",\"job_id\":\"0000B2\",\"object_height\":78.0,\"start_time\":1796535406.4013126}",
         "outlines": "{\"filename\":\"Voron2/Emu/mmu-completion-2-orca_ABS_1h21m.gcode\",\"objects\":[[[155.8,169.5],[197.8,169.5],[197.8,180.5],[155.8,180.5],[155.8,169.5]],[[115.6,138.5],[116.1,137.4],[117.0,136.5],[118.1,135.9],[119.3,135.7],[183.6,135.7],[184.2,135.9],[184.4,136.4],[184.3,136.8],[184.0,137.1],[167.4,147.3],[162.9,149.1],[154.2,149.3],[133.2,147.6],[116.7,141.1],[115.6,138.5]],[[108.7,163.7],[145.4,163.7],[145.4,189.8],[108.7,189.8],[108.7,163.7]]]}"
       },
       "default_macros": {
@@ -418,20 +423,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 17.972222222205662
+            "used_h": 18.753333333319393
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 17.972222222205662
+            "used_h": 18.753333333319393
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 17.972222222205662
+            "used_h": 18.753333333319393
           }
         },
-        "total_h": 17.972222222205662
+        "total_h": 18.753333333319393
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -584,10 +589,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.6246626973152161
+        "heat_rate": 0.615192174911499
       },
       "heater_bed": {
-        "heat_rate": 6.318579196929932
+        "heat_rate": 5.699491500854492
       }
     }
   },
