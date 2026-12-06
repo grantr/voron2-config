@@ -328,7 +328,7 @@
             "temperature_sensor cartographer",
             "temperature_sensor chamber"
           ],
-          "timestamp": "2026-12-06T01:27:04Z"
+          "timestamp": "2026-12-06T03:13:24Z"
         },
         "optional": []
       },
@@ -340,6 +340,7 @@
         "auto_paired_bases": [
           "LED",
           "LIGHT",
+          "MMU_LED",
           "NOZZLE_LED",
           "SET_NOZZLE_LEDS"
         ],
@@ -350,14 +351,13 @@
           ]
         },
         "color_presets": [
-          "#FFFFFF",
-          "#FFD700",
-          "#FF6B35",
-          "#4FC3F7",
           "#FF4444",
+          "#FF6B35",
           "#66BB6A",
+          "#00BCD4",
+          "#2962FF",
           "#9C27B0",
-          "#00BCD4"
+          "#FF4081"
         ],
         "last_brightness": 100,
         "last_color": "#FFFFFF",
@@ -392,6 +392,14 @@
             "name": "LED",
             "off_macro": "LED_OFF",
             "on_macro": "LED_ON",
+            "presets": [],
+            "toggle_macro": "",
+            "type": "on_off"
+          },
+          {
+            "name": "MMU LED",
+            "off_macro": "MMU_LED_OFF",
+            "on_macro": "MMU_LED_ON",
             "presets": [],
             "toggle_macro": "",
             "type": "on_off"
