@@ -81,18 +81,6 @@
         "total": 554
       },
       {
-        "heating": 492,
-        "phases": {
-          "BED_MESH": 9,
-          "PURGING": 24,
-          "QGL": 31
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795592367,
-        "total": 408,
-        "window": 1
-      },
-      {
         "heating": 484,
         "phases": {
           "BED_MESH": 9,
@@ -249,6 +237,20 @@
         "timestamp": 1796600682,
         "total": 569,
         "window": 1
+      },
+      {
+        "heating": 140,
+        "phases": {
+          "BED_MESH": 10,
+          "CLEANING": 57,
+          "HOMING": 13,
+          "PURGING": 156,
+          "QGL": 12
+        },
+        "temp_bucket": 2,
+        "timestamp": 1796603906,
+        "total": 404,
+        "window": 1
       }
     ]
   },
@@ -258,7 +260,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Voron2/Emu/emu-orca-Box accessories x2_ABS_54m41s.gcode\",\"job_id\":\"0000B7\",\"object_height\":78.0,\"start_time\":1796603166.0473893}",
+        "last_occupied": "{\"filename\":\"Voron2/Emu/emu-orca-Box accessories x2_ABS_54m41s.gcode\",\"job_id\":\"0000B8\",\"object_height\":78.0,\"start_time\":1796603502.0635664}",
         "outlines": "{\"filename\":\"Voron2/Emu/emu-orca-Box accessories x2_ABS_54m41s.gcode\",\"objects\":[[[104.5,164.4],[106.2,143.3],[112.7,126.8],[115.0,125.8],[115.5,125.7],[116.5,126.3],[117.3,127.1],[117.9,128.2],[118.1,129.3],[118.1,193.7],[118.0,194.2],[117.6,194.5],[117.1,194.5],[116.6,194.2],[106.4,177.4],[104.6,173.1],[104.5,164.4]]]}"
       },
       "default_macros": {
@@ -429,20 +431,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 25.932222222232358
+            "used_h": 26.67250000001262
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 25.932222222232358
+            "used_h": 26.67250000001262
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 25.932222222232358
+            "used_h": 26.67250000001262
           }
         },
-        "total_h": 25.932222222232358
+        "total_h": 26.67250000001262
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -595,10 +597,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.5779008269309998
+        "heat_rate": 0.6199861764907837
       },
       "heater_bed": {
-        "heat_rate": 5.124334812164307
+        "heat_rate": 4.130361557006836
       }
     }
   },
