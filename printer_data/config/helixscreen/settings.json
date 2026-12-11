@@ -266,8 +266,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Voron2/Emu/emu-orca-Box Base 2x_ABS_16h44m.gcode\",\"job_id\":\"0000B9\",\"object_height\":129.8,\"start_time\":1796609814.7256172}",
-        "outlines": "{\"filename\":\"Voron2/Emu/emu-orca-Box Base 2x_ABS_16h44m.gcode\",\"objects\":[[[105.0,28.5],[106.0,27.5],[194.0,27.5],[195.0,28.5],[195.0,271.5],[194.0,272.5],[106.0,272.5],[105.0,271.5],[105.0,28.5]]]}"
+        "last_occupied": "{\"filename\":\"Voron2/Emu/emu-orca_ABS_4h40m.gcode\",\"job_id\":\"0000BA\",\"object_height\":13.8,\"start_time\":1796962894.9408677}",
+        "outlines": "{\"filename\":\"Voron2/Emu/emu-orca_ABS_4h40m.gcode\",\"objects\":[[[27.5,46.9],[272.5,46.9],[272.5,253.0],[27.5,253.0]],[[177.2,253.2],[177.5,251.9],[178.2,250.8],[179.3,250.1],[180.5,249.8],[256.4,249.8],[256.4,263.4],[256.3,263.9],[180.2,263.8],[179.2,263.5],[178.4,263.1],[177.7,262.3],[177.3,261.3],[177.2,260.4],[177.2,253.2]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
