@@ -73,19 +73,6 @@
         "total": 554
       },
       {
-        "heating": 484,
-        "phases": {
-          "BED_MESH": 9,
-          "HOMING": 31,
-          "PURGING": 24,
-          "QGL": 85
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795683676,
-        "total": 640,
-        "window": 1
-      },
-      {
         "heating": 136,
         "phases": {
           "BED_MESH": 49,
@@ -256,6 +243,18 @@
         "temp_bucket": 1,
         "timestamp": 1796611401,
         "total": 1586,
+        "window": 1
+      },
+      {
+        "heating": 46,
+        "phases": {
+          "BED_MESH": 55,
+          "CLEANING": 41,
+          "QGL": 35
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797200703,
+        "total": 408,
         "window": 1
       }
     ]
@@ -603,10 +602,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.571111798286438
+        "heat_rate": 0.5987452864646912
       },
       "heater_bed": {
-        "heat_rate": 5.522947311401367
+        "heat_rate": 4.871811866760254
       }
     }
   },
