@@ -264,7 +264,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Voron2/Emu/emu-orca_ABS_4h33m.gcode\",\"job_id\":\"0000BD\",\"object_height\":13.8,\"start_time\":1797201310.5705843}",
+        "last_occupied": "{\"filename\":\"Voron2/Emu/emu-orca_ABS_4h33m.gcode\",\"job_id\":\"0000BE\",\"object_height\":13.8,\"start_time\":1797215264.1345088}",
         "outlines": "{\"filename\":\"Voron2/Emu/emu-orca_ABS_4h33m.gcode\",\"objects\":[[[27.5,46.9],[272.5,46.9],[272.5,253.0],[27.5,253.0]],[[177.2,253.2],[177.5,251.9],[178.2,250.8],[179.3,250.1],[180.5,249.8],[256.4,249.8],[256.4,263.4],[256.3,263.9],[180.2,263.8],[179.2,263.5],[178.4,263.1],[177.7,262.3],[177.3,261.3],[177.2,260.4],[177.2,253.2]]]}"
       },
       "default_macros": {
