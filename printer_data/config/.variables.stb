@@ -1,6 +1,6 @@
 [Variables]
 filament_used = 6796112.440144725
-filterusetime = 892480
+filterusetime = 0
 lastservicetime = 2898874
 mmu__revision = 614
 mmu_extruder_state_filament_remaining = 0
