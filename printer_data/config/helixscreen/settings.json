@@ -263,8 +263,8 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Voron2/Emu/emu-orca_ABS_4h37m.gcode\",\"job_id\":\"0000BF\",\"object_height\":13.8,\"start_time\":1797215671.0912123}",
-        "outlines": "{\"filename\":\"Voron2/Emu/emu-orca_ABS_4h37m.gcode\",\"objects\":[[[27.5,46.9],[272.5,46.9],[272.5,253.0],[27.5,253.0]],[[177.2,253.2],[177.5,251.9],[178.2,250.8],[179.3,250.1],[180.5,249.8],[256.4,249.8],[256.4,263.4],[256.3,263.9],[180.2,263.8],[179.2,263.5],[178.4,263.1],[177.7,262.3],[177.3,261.3],[177.2,260.4],[177.2,253.2]]]}"
+        "last_occupied": "{\"filename\":\"Voron2/Emu/emu-orca_ABS_8h48m.gcode\",\"job_id\":\"0000C0\",\"object_height\":79.0,\"start_time\":1797229672.8817215}",
+        "outlines": "{\"filename\":\"Voron2/Emu/emu-orca_ABS_8h48m.gcode\",\"objects\":[[[21.1,36.1],[286.6,36.1],[286.6,283.1],[21.1,283.1]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -434,20 +434,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 46.44888888878303
+            "used_h": 53.32333333316261
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 46.44888888878303
+            "used_h": 53.32333333316261
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 46.44888888878303
+            "used_h": 53.32333333316261
           }
         },
-        "total_h": 46.44888888878303
+        "total_h": 53.32333333316261
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -600,10 +600,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.5886015892028809
+        "heat_rate": 0.6112536191940308
       },
       "heater_bed": {
-        "heat_rate": 4.046163558959961
+        "heat_rate": 4.812979221343994
       }
     }
   },
