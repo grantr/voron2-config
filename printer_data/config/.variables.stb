@@ -1,8 +1,8 @@
 [Variables]
-filament_used = 6921713.990664029
-filterusetime = 51624
-lastservicetime = 2950498
-mmu__revision = 625
+filament_used = 6976268.182956404
+filterusetime = 76373
+lastservicetime = 2975247
+mmu__revision = 628
 mmu_extruder_state_filament_remaining = 28.2
 mmu_extruder_state_filament_remaining_color = 'ffffff'
 mmu_extruder_state_filament_remaining_material = 'ABS'
@@ -30,11 +30,11 @@ mmu_state_last_tool = 0
 mmu_state_sensor_enabled = {}
 mmu_state_tool_selected = 0
 mmu_state_tool_to_gate_map = [0]
-mmu_statistics_counters = {'mmu_restarts': {'count': 95, 'limit': -1, 'warning': ''}, 'cutter_blade': {'count': 29, 'limit': -1, 'warning': ''}}
-mmu_statistics_swaps = {'pre_unload': 13.8, 'post_unload': 11.4, 'unload': 942.82, 'pre_load': 8.93, 'load': 1210.35, 'form_tip': 206.77, 'post_preload': 2.69, 'purge': 576.91, 'post_load': 8.77, 'total_swaps': 21, 'swaps_since_pause': 12, 'swaps_since_pause_record': 12, 'total': 782.63, 'total_pauses': 20, 'pause': 1859.37}
+mmu_statistics_counters = {'mmu_restarts': {'count': 95, 'limit': -1, 'warning': ''}, 'cutter_blade': {'count': 30, 'limit': -1, 'warning': ''}}
+mmu_statistics_swaps = {'pre_unload': 14.1, 'post_unload': 11.7, 'unload': 960.34, 'pre_load': 9.23, 'load': 1246.7, 'form_tip': 210.11, 'post_preload': 2.69, 'purge': 594.95, 'post_load': 9.11, 'total_swaps': 22, 'swaps_since_pause': 13, 'swaps_since_pause_record': 13, 'total': 819.28, 'total_pauses': 20, 'pause': 1859.37}
 mmu_unit0_bowden_home = 'mmu_exit'
-mmu_unit0_bowden_lengths = [1280.3]
-mmu_unit0_gear_rotation_distances = [22.9892]
-mmu_unit0_statistics_gate_0 = {'pauses': 20, 'loads': 31, 'load_distance': 39980.3, 'load_delta': 0.0, 'unloads': 47, 'unload_distance': 54741.4, 'unload_delta': 0.0, 'load_failures': 2, 'unload_failures': 8, 'quality': -1.0}
-totalprintingtime = 4223747
+mmu_unit0_bowden_lengths = [1304.8]
+mmu_unit0_gear_rotation_distances = [22.5573]
+mmu_unit0_statistics_gate_0 = {'pauses': 20, 'loads': 32, 'load_distance': 41240.6, 'load_delta': 0.0, 'unloads': 48, 'unload_distance': 55901.7, 'unload_delta': 0.0, 'load_failures': 2, 'unload_failures': 8, 'quality': -1.0}
+totalprintingtime = 4248496
 
