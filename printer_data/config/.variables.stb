@@ -2,7 +2,7 @@
 filament_used = 7030822.375248888
 filterusetime = 101123
 lastservicetime = 2999997
-mmu__revision = 640
+mmu__revision = 642
 mmu_extruder_state_filament_remaining = 28.2
 mmu_extruder_state_filament_remaining_color = 'ffffff'
 mmu_extruder_state_filament_remaining_material = 'ABS'
