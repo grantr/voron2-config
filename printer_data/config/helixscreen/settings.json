@@ -263,7 +263,7 @@
         "toolhead_style": 2
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Voron2/Emu/emu-orca_ABS_8h48m.gcode\",\"job_id\":\"0000C2\",\"object_height\":79.0,\"start_time\":1797318657.095638}",
+        "last_occupied": "{\"filename\":\"Voron2/Emu/emu-orca_ABS_8h48m.gcode\",\"job_id\":\"0000C3\",\"object_height\":79.0,\"start_time\":1798353394.829516}",
         "outlines": "{\"filename\":\"Voron2/Emu/emu-orca_ABS_8h48m.gcode\",\"objects\":[[[21.1,36.1],[286.6,36.1],[286.6,283.1],[21.1,283.1]]]}"
       },
       "default_macros": {
@@ -434,20 +434,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 63.93277777750694
+            "used_h": 70.80777777761621
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 63.93277777750694
+            "used_h": 70.80777777761621
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 63.93277777750694
+            "used_h": 70.80777777761621
           }
         },
-        "total_h": 63.93277777750694
+        "total_h": 70.80777777761621
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -600,7 +600,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.6084865927696228
+        "heat_rate": 0.6143015027046204
       },
       "heater_bed": {
         "heat_rate": 4.517321586608887
