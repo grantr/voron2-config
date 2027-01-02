@@ -2,7 +2,7 @@
 filament_used = 7403247.988313428
 filterusetime = 94897
 lastservicetime = 3209926
-mmu__revision = 706
+mmu__revision = 708
 mmu_extruder_state_filament_remaining = 28.2
 mmu_extruder_state_filament_remaining_color = '3a3c3b'
 mmu_extruder_state_filament_remaining_material = 'ABS'
@@ -30,7 +30,7 @@ mmu_state_last_tool = 0
 mmu_state_sensor_enabled = {}
 mmu_state_tool_selected = 0
 mmu_state_tool_to_gate_map = [0]
-mmu_statistics_counters = {'mmu_restarts': {'count': 95, 'limit': -1, 'warning': ''}, 'cutter_blade': {'count': 40, 'limit': -1, 'warning': ''}}
+mmu_statistics_counters = {'mmu_restarts': {'count': 96, 'limit': -1, 'warning': ''}, 'cutter_blade': {'count': 40, 'limit': -1, 'warning': ''}}
 mmu_statistics_swaps = {'pre_unload': 17.38, 'post_unload': 15.0, 'unload': 1151.65, 'pre_load': 12.53, 'load': 1605.92, 'form_tip': 243.53, 'post_preload': 5.13, 'purge': 775.3, 'post_load': 12.57, 'total_swaps': 31, 'swaps_since_pause': 6, 'swaps_since_pause_record': 16, 'total': 1169.83, 'total_pauses': 21, 'pause': 2992.04}
 mmu_unit0_bowden_home = 'mmu_exit'
 mmu_unit0_bowden_lengths = [1305.2]
